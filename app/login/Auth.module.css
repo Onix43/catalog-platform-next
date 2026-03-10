@@ -1,0 +1,43 @@
+.container {
+  min-height: 80vh;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+}
+
+.card {
+  width: 380px;
+
+  background: white;
+
+  padding: 32px;
+
+  border-radius: 16px;
+
+  border: 1px solid #e5e7eb;
+
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 16px;
+}
+
+.title {
+  font-size: 22px;
+
+  font-weight: 700;
+
+  text-align: center;
+}
+
+.form {
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 14px;
+}

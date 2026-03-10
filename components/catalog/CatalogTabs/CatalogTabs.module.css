@@ -1,0 +1,33 @@
+.tabs {
+  display: flex;
+
+  gap: 14px;
+
+  margin-top: 30px;
+}
+
+.tab {
+  padding: 10px 18px;
+
+  border-radius: 8px;
+
+  background: white;
+
+  border: 1px solid #e5e7eb;
+
+  font-size: 14px;
+
+  cursor: pointer;
+
+  transition: 0.2s;
+}
+
+.tab:hover {
+  background: #f1f5f9;
+}
+
+.active {
+  background: #6366f1;
+  color: white;
+  border: none;
+}

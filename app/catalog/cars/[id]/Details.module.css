@@ -1,0 +1,41 @@
+.container {
+  max-width: 800px;
+
+  margin: 40px auto;
+
+  background: white;
+
+  padding: 32px;
+
+  border-radius: 16px;
+
+  border: 1px solid #e5e7eb;
+}
+
+.title {
+  font-size: 28px;
+
+  font-weight: 700;
+
+  margin-bottom: 20px;
+}
+
+.info {
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 12px;
+
+  font-size: 16px;
+}
+
+.row {
+  display: flex;
+
+  justify-content: space-between;
+
+  padding-bottom: 10px;
+
+  border-bottom: 1px solid #f1f5f9;
+}
